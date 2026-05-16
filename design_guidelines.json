@@ -1,0 +1,121 @@
+{
+  "theme": "Corporate Luxury Industrial",
+  "archetype": "Hybrid: Archetype 4 (Swiss & High-Contrast) + Archetype 5 (Jewel & Luxury)",
+  "vibe": "Premium, Elegant, Trustworthy, Highly Professional, Modern B2B Manufacturing",
+  "colors": {
+    "primary": {
+      "default": "#0F172A",
+      "light": "#1E3A8A",
+      "dark": "#020617",
+      "description": "Deep Blue - Anchors the brand with a premium, corporate, and trustworthy feel."
+    },
+    "secondary": {
+      "default": "#94A3B8",
+      "light": "#CBD5E1",
+      "dark": "#64748B",
+      "description": "Silver/Metallic - Provides the industrial, high-end manufacturing aesthetic."
+    },
+    "accent": {
+      "default": "#2563EB",
+      "hover": "#1D4ED8",
+      "description": "Vibrant Blue for CTAs, floating WhatsApp button, and highlights to draw attention without breaking the corporate palette."
+    },
+    "neutral": {
+      "background": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "border": "#E2E8F0",
+      "text_main": "#0F172A",
+      "text_muted": "#475569"
+    }
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-slate-900",
+      "h2": "text-3xl sm:text-4xl font-semibold tracking-tight text-slate-900",
+      "h3": "text-2xl sm:text-3xl font-medium tracking-tight text-slate-800",
+      "h4": "text-xl font-medium text-slate-800",
+      "body": "text-base text-slate-600 leading-relaxed",
+      "label": "text-xs font-bold uppercase tracking-[0.2em] text-blue-600"
+    },
+    "rules": "Never center headings unless explicitly building a centered hero section. Left-align for B2B readability. Use Outfit for a modern, geometric premium feel, and Manrope for dense technical data in the admin panel and product descriptions."
+  },
+  "layout_strategy": {
+    "marketing_pages": {
+      "grid": "The Tetris Grid (Asymmetrical bento-style) for 'Why Choose Us' and 'Industries' sections.",
+      "spacing": "Generous spacing. Use py-24 for main sections, gap-8 to gap-12 for grids.",
+      "hero": "Full viewport height (min-h-screen) with a dark overlay (bg-slate-950/70) over a premium industrial image to ensure the white text and primary CTA pop."
+    },
+    "admin_panel": {
+      "grid": "The Control Room (Dense, strictly aligned) with tight gaps (gap-4).",
+      "spacing": "Compact spacing (p-4 to p-6). Every pixel must have utility.",
+      "surfaces": "Flat white backgrounds, 1px subtle border (border-slate-200), no shadows for standard cards."
+    }
+  },
+  "components": {
+    "header": {
+      "style": "Sticky, glassmorphism (backdrop-blur-xl bg-white/80), 1px bottom border (border-slate-200).",
+      "behavior": "Fixed to top (z-50). Ensures navigation is always accessible for B2B buyers."
+    },
+    "cards": {
+      "product_cards": "Solid white background, sleek 1px silver border, hover effect that adds a subtle shadow-xl and a slight -translate-y-1 lift.",
+      "testimonial_cards": "Use 'Tracing Beam' or subtle left-border accent in Primary Deep Blue to signify authority and trust."
+    },
+    "buttons": {
+      "primary": "bg-blue-600 text-white hover:bg-blue-700 transition-colors shadow-lg shadow-blue-500/30 rounded-none or rounded-sm (industrial sharp edges).",
+      "secondary": "border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 transition-colors",
+      "whatsapp": "Fixed bottom-right (z-50), bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-2xl transition-transform hover:scale-110."
+    },
+    "footer": {
+      "style": "Massive dark footer (bg-slate-950), text-white, with large brand typography and trust badges.",
+      "spacing": "py-24"
+    }
+  },
+  "motion_and_interactions": {
+    "scroll": "Smooth scrolling (use lenis if applicable) with staggered fade-ups (Framer Motion) for product arrays and industry grids.",
+    "hover": "Slight scale or lift on interactive elements. Explicitly set text colors on hover (e.g., hover:text-blue-600).",
+    "counters": "Use Framer Motion or standard React hooks to animate numerical counters when they scroll into view (e.g., '10+ Years Experience', '50K+ Tons Supplied')."
+  },
+  "media": {
+    "hero_abstract_granules": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/f20c3d48-9e55-4250-ab72-f4c4091271e9/images/e9885f2ce4df52a0fcb53240ee6a7361321e9559b04d6df3e2b4c6329a74b4f6.png",
+      "description": "Abstract background with floating high-quality colorful plastic granules, deep blue and silver lighting, premium industrial aesthetic."
+    },
+    "hero_factory_exterior": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/f20c3d48-9e55-4250-ab72-f4c4091271e9/images/f53eddd4f99740e1c1ceeca2b5da3627482e3ba9273ad93ce9530e49c4cbd823.png",
+      "description": "Luxurious modern manufacturing facility exterior at dusk, golden hour lighting over deep blue metallic structures."
+    },
+    "product_pellet_macro": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/f20c3d48-9e55-4250-ab72-f4c4091271e9/images/d616ad8afc7c730b86bc7c9861cb4fcde965021136164683c364e2dad58512da.png",
+      "description": "Close up macro photography of pristine translucent plastic polymer pellets on a sleek silver metallic surface."
+    },
+    "industry_logistics": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/f20c3d48-9e55-4250-ab72-f4c4091271e9/images/c17ab45a47b55b19fa7d63b2ea2e53912528e710d4ee5c6f3eb4e3d353a332dc.png",
+      "description": "Premium B2B industrial packaging and logistics scene, clean modern warehouse."
+    },
+    "industrial_equipment_1": {
+      "url": "https://images.unsplash.com/photo-1774887810190-5de1cc9cb06e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBmYWN0b3J5JTIwaW5kdXN0cmlhbCUyMG1hY2hpbmVyeXxlbnwwfHx8fDE3Nzc3OTc0NTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Industrial processing equipment in a laboratory/factory setting."
+    },
+    "industrial_laser": {
+      "url": "https://images.unsplash.com/photo-1764114235916-74de69e6851f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBmYWN0b3J5JTIwaW5kdXN0cmlhbCUyMG1hY2hpbmVyeXxlbnwwfHx8fDE3Nzc3OTc0NTd8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Industrial laser cutting machine working on metal."
+    },
+    "corporate_team": {
+      "url": "https://images.unsplash.com/photo-1769740333462-9a63bfa914bc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2OTV8MHwxfHNlYXJjaHwzfHxjb3Jwb3JhdGUlMjBidXNpbmVzcyUyMHRlYW0lMjBtZWV0aW5nfGVufDB8fHx8MTc3Nzc5NzQ1N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Business meeting with people around a conference table."
+    }
+  },
+  "instructions_to_main_agent": [
+    "Use pure HTML and Tailwind for Marketing pages (Home, About). Do NOT use Shadcn Card/Section wrappers for layout there as it restricts creativity.",
+    "Use Shadcn UI extensively for the Admin Panel (Tables, Forms, Dialogs).",
+    "All interactive elements MUST include a data-testid attribute in kebab-case based on role (e.g., data-testid='hero-cta-button', data-testid='whatsapp-float-btn').",
+    "Use lucide-react for all icons unless a specific brand icon (like WhatsApp) requires react-icons. Provide yarn add command if installing new libraries.",
+    "For the hero section, ensure the overlay is not pitch black. Use bg-slate-900/60 to maintain the deep blue/silver premium B2B theme.",
+    "Use Framer Motion for scroll animations and the animated counters in the 'Trust/Stats' section.",
+    "Ensure the Admin panel is strictly functional, dense (Control Room layout), and relies on the neutral palette with Deep Blue accents.",
+    "Do not use placeholder images. Rely entirely on the provided media URLs.",
+    "Maintain strict spacing logic: headers and footers need generous padding, elements should not feel cramped."
+  ]
+}
